@@ -1,4 +1,4 @@
-import react from 'react';
+import React from 'react';
 import {Navbar,Nav,NavDropdown,Container,Image} from 'react-bootstrap';
 
 const Header = () => {
